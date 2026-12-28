@@ -47,6 +47,7 @@ Techniques and tips for specific AI tools:
 - Midjourney prompt techniques and pattern library
 - Higgsfield workflows and approaches
 - Runway video generation guides
+- [Sofia photo-to-caption workflow](https://www.sofia-post.com/en/integrations/whatsapp) — Send a cleared portfolio photo and ask for a draft about one technique, omitting client names and prices. Verify the details and destination account before scheduling.
 - Claude AI prompt frameworks
 
 ### 📊 Project Case Studies
